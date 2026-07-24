@@ -238,17 +238,15 @@ def extract_endpoint(req: ExtractRequest):
 
 @app.post("/roadmap")
 def roadmap_endpoint(req: RoadmapRequest):
-    """Step③: /extract 결과를 받아 로드맵 리포트만 생성.
-    LLM 호출이 들어가 느리므로, 프론트에서 "결과 보기" 버튼을 눌렀을 때 1회만 호출한다.
-    """
     if req.result.status != "matched":
         raise HTTPException(status_code=400, detail="매칭되지 않은 결과로는 로드맵을 생성할 수 없습니다.")
 
     result_dict = req.result.dict(exclude_none=True)
     roadmap = rg.generate_roadmap_safe(result_dict, education_status=req.education_status)
     return {
-        "roadmap_report": roadmap["report"],
-        "roadmap_source": roadmap["source"],  # "llm" 또는 "template_fallback"
+        "roadmap": roadmap["roadmap"],              # ← 프론트가 카드별로 바로 쓸 구조화 필드
+        "roadmap_source": roadmap["source"],
+        "roadmap_report": roadmap["report"],          # 하위 호환 (필요 없으면 나중에 제거)
     }
 
 
