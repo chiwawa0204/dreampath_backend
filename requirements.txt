@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+bcrypt
+pydantic[email]
+requests
+anthropic

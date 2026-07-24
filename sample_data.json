@@ -1,0 +1,471 @@
+{
+  "job_categories": [
+    {
+      "category_id": "tech_sw",
+      "category_name": "기술/SW 분야",
+      "sub_jobs": [
+        "웹/앱 개발",
+        "데이터 라벨링"
+      ]
+    },
+    {
+      "category_id": "creative",
+      "category_name": "크리에이티브 분야",
+      "sub_jobs": [
+        "영상 편집",
+        "소셜미디어 콘텐츠 기획 및 디자인"
+      ]
+    },
+    {
+      "category_id": "service_fb",
+      "category_name": "서비스/식음료 분야",
+      "sub_jobs": [
+        "바리스타",
+        "제과제빵",
+        "매장 운영 관리"
+      ]
+    },
+    {
+      "category_id": "admin",
+      "category_name": "행정/사무 분야",
+      "sub_jobs": [
+        "일반 사무",
+        "고객 서비스(CS) 관리"
+      ]
+    }
+  ],
+  "ncs_competency_units": [
+    {
+      "unit_code": "2102010102_18v4",
+      "unit_name": "과자류제품 재료혼합",
+      "category_id": "service_fb",
+      "job_title": "제과제빵",
+      "description": "과자류제품 재료혼합이란 제품종류에 맞는 반죽방법으로 반죽하고, 충전물을 제조하는 능력이다.",
+      "match_keywords": [
+        "빵만들기",
+        "베이킹",
+        "반죽",
+        "오븐",
+        "제과",
+        "쿠키",
+        "케이크",
+        "디저트만들기"
+      ],
+      "youth_friendly_desc": "빵이나 과자 반죽을 만들고 구워서 완성하는 능력이에요"
+    },
+    {
+      "unit_code": "0202030201_17v2",
+      "unit_name": "문서작성",
+      "category_id": "admin",
+      "job_title": "일반 사무",
+      "description": "문서작성이란 부서 내ㆍ외부에서 요청된 문서를 작성하기 위하여 내용을 계획하고 자료를 조사ㆍ정리ㆍ편집하여 목적에 맞는 문서를 완성하는 능력이다.",
+      "match_keywords": [
+        "문서작성",
+        "보고서",
+        "엑셀",
+        "워드",
+        "타이핑",
+        "서류정리",
+        "자료조사",
+        "PPT만들기"
+      ],
+      "youth_friendly_desc": "보고서나 서류를 조사하고 정리해서 작성하는 능력이에요"
+    },
+    {
+      "unit_code": "0802010111_20v3",
+      "unit_name": "시각디자인 프로젝트 기획",
+      "category_id": "creative",
+      "job_title": "소셜미디어 콘텐츠 기획 및 디자인",
+      "description": "시각디자인 프로젝트 기획이란 디자인 프로젝트의 목적, 내용, 일정, 요구사항을 파악하여 전체 디자인 프로세스를 구상하는 능력이다.",
+      "match_keywords": [
+        "콘텐츠기획",
+        "인스타",
+        "카드뉴스",
+        "디자인",
+        "기획",
+        "SNS운영",
+        "피드꾸미기",
+        "썸네일"
+      ],
+      "youth_friendly_desc": "SNS에 올릴 콘텐츠를 기획하고 디자인하는 능력이에요"
+    },
+    {
+      "unit_code": "2001020225_19v5",
+      "unit_name": "화면 구현",
+      "category_id": "tech_sw",
+      "job_title": "웹/앱 개발",
+      "description": "화면 구현이란 UI 요구사항을 확인하여 설계한 UI 설계를 기반으로 화면을 구현하는 능력이다.",
+      "match_keywords": [
+        "코딩",
+        "웹개발",
+        "앱개발",
+        "프로그래밍",
+        "화면만들기",
+        "웹사이트제작",
+        "React",
+        "HTML"
+      ],
+      "youth_friendly_desc": "웹사이트나 앱의 화면을 직접 만드는 능력이에요"
+    },
+    {
+      "unit_code": "2001070303_19v1",
+      "unit_name": "인공지능 데이터 확보",
+      "category_id": "tech_sw",
+      "job_title": "데이터 라벨링",
+      "description": "인공지능 데이터 확보란 인공지능 모델에 필요한 데이터 확보 계획을 수립하고, 데이터를 수집하여 확보하는 능력이다.",
+      "match_keywords": [
+        "데이터라벨링",
+        "태깅",
+        "데이터입력",
+        "이미지분류",
+        "데이터수집",
+        "엑셀정리",
+        "라벨링알바",
+        "데이터정리"
+      ],
+      "youth_friendly_desc": "AI가 학습할 수 있도록 사진이나 글에 이름표(라벨)를 붙이고 데이터를 모으는 능력이에요"
+    },
+    {
+      "unit_code": "0803040604_15v2",
+      "unit_name": "영상편집",
+      "category_id": "creative",
+      "job_title": "영상 편집",
+      "description": "영상편집이란 촬영이 완료된 영상소스와 자료를 편집원칙과 시나리오에 따라 순서대로 연결하고 다듬어 완성하는 능력이다.",
+      "match_keywords": [
+        "영상편집",
+        "컷편집",
+        "유튜브",
+        "편집프로그램",
+        "브이로그",
+        "자막작업",
+        "프리미어",
+        "영상제작"
+      ],
+      "youth_friendly_desc": "찍은 영상을 순서대로 자르고 이어붙여서 완성하는 능력이에요"
+    },
+    {
+      "unit_code": "1301020302_13v1",
+      "unit_name": "커피 원두 선택",
+      "category_id": "service_fb",
+      "job_title": "바리스타",
+      "description": "커피 원두 선택이란 사용 목적에 따라 원두의 배합 비율, 볶음 정도 및 숙성 정도를 확인하고 평가하여 원두를 선택하는 능력이다.",
+      "match_keywords": [
+        "바리스타",
+        "커피",
+        "원두",
+        "카페알바",
+        "라떼아트",
+        "핸드드립",
+        "에스프레소",
+        "커피내리기",
+        "포스기",
+        "계산"
+      ],
+      "youth_friendly_desc": "커피 원두를 고르고 맛있는 커피를 내리는 능력이에요"
+    },
+    {
+      "unit_code": "1001010103_20v2",
+      "unit_name": "영업 전략수립",
+      "category_id": "service_fb",
+      "job_title": "매장 운영 관리",
+      "description": "영업 전략수립이란 시장환경 및 경쟁사를 분석하여 영업목표를 달성하기 위한 전략을 수립하는 능력이다.",
+      "match_keywords": [
+        "매장관리",
+        "재고관리",
+        "발주",
+        "매출관리",
+        "가게운영",
+        "오픈마감",
+        "판매",
+        "매장알바",
+        "재고",
+        "재고정리"
+      ],
+      "youth_friendly_desc": "가게 운영 전체를 계획하고 관리하는 능력이에요"
+    },
+    {
+      "unit_code": "0201030206_21v3",
+      "unit_name": "고객 필요정보 제공",
+      "category_id": "admin",
+      "job_title": "고객 서비스(CS) 관리",
+      "description": "고객 필요정보 제공이란 고객이 필요로 하는 정보를 신속하고 정확하게 파악하여 제공하는 능력이다.",
+      "match_keywords": [
+        "고객응대",
+        "CS",
+        "전화상담",
+        "민원처리",
+        "손님응대",
+        "컴플레인",
+        "고객상담",
+        "친절응대"
+      ],
+      "youth_friendly_desc": "손님 문의에 답하고 필요한 걸 도와주는 능력이에요"
+    }
+  ],
+  "training_courses": [
+    {
+      "course_id": "WORK24-REAL-0010",
+      "course_name": "제과자격증 실기 취득과정(실기)",
+      "provider": "한솔요리커피바리스타제과제빵학원",
+      "unit_code": "2102010102_18v4",
+      "category_id": "service_fb",
+      "region": "인천 부평구",
+      "duration_weeks": 3,
+      "cost_support": "국민내일배움카드(일반)",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20240000479382&tracseTme=1&crseTracseSe=C0061&trainstCstmrId=500041553697",
+      "verified": true
+    },
+    {
+      "course_id": "WORK24-REAL-0019",
+      "course_name": "핵심만 콕! 바로 쓰는 사무행정 실무",
+      "provider": "(주)휴넷",
+      "unit_code": "0202030201_17v2",
+      "category_id": "admin",
+      "region": "전국(온라인)",
+      "duration_weeks": 4,
+      "cost_support": "근로자원격훈련",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20243000999341&tracseTme=25&crseTracseSe=C0031&trainstCstmrId=500020043313",
+      "verified": true
+    },
+    {
+      "course_id": "WORK24-REAL-0006",
+      "course_name": "모두의 포토샵 CC",
+      "provider": "(주)휴넷",
+      "unit_code": "0802010111_20v3",
+      "category_id": "creative",
+      "region": "전국(온라인)",
+      "duration_weeks": 4,
+      "cost_support": "근로자원격훈련",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20243000984115&tracseTme=27&crseTracseSe=C0031&trainstCstmrId=500020043313",
+      "verified": true
+    },
+    {
+      "course_id": "WORK24-REAL-0007",
+      "course_name": "커피바리스타 1급 자격 취득반 (오전)",
+      "provider": "이태리바리스타학원",
+      "unit_code": "1301020302_13v1",
+      "category_id": "service_fb",
+      "region": "경기도 화성시",
+      "duration_weeks": 8,
+      "cost_support": "국민내일배움카드(일반)",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20240000491089&tracseTme=1&crseTracseSe=C0061&trainstCstmrId=500033464891",
+      "verified": true
+    },
+    {
+      "course_id": "WORK24-REAL-0002",
+      "course_name": "영상제작PD가 알려주는 올인원 영상편집 [프리미어CC]",
+      "provider": "챔프스터디 원격평생교육원",
+      "unit_code": "0803040604_15v2",
+      "category_id": "creative",
+      "region": "전국(온라인)",
+      "duration_weeks": 4,
+      "cost_support": "근로자원격훈련",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20243001058590&tracseTme=1&crseTracseSe=C0031&trainstCstmrId=500020025590",
+      "verified": true
+    },
+    {
+      "course_id": "WORK24-REAL-0025",
+      "course_name": "왕초보를 위한 프론트엔드 개발자 첫걸음 : 기초 코딩, 리액트, 취업 가이드까지 한 번에!",
+      "provider": "윈스펙원격평생교육원",
+      "unit_code": "2001020225_19v5",
+      "category_id": "tech_sw",
+      "region": "전국(온라인)",
+      "duration_weeks": 4,
+      "cost_support": "근로자원격훈련",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20243001035736&tracseTme=93&crseTracseSe=C0031&trainstCstmrId=500034225481",
+      "verified": true
+    },
+    {
+      "course_id": "WORK24-REAL-0026",
+      "course_name": "AI로 일하는 기술",
+      "provider": "미래디지털 원격평생교육원",
+      "unit_code": "2001070303_19v1",
+      "category_id": "tech_sw",
+      "region": "전국(온라인)",
+      "duration_weeks": 4,
+      "cost_support": "근로자원격훈련",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20243000988135&tracseTme=43&crseTracseSe=C0031&trainstCstmrId=500020011130",
+      "verified": true
+    },
+    {
+      "course_id": "WORK24-REAL-0013",
+      "course_name": "CS리더스 자격대비반_핵심이론+문제풀이",
+      "provider": "에듀퓨어",
+      "unit_code": "0201030206_21v3",
+      "category_id": "admin",
+      "region": "전국(온라인)",
+      "duration_weeks": 4,
+      "cost_support": "근로자원격훈련",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20243001020716&tracseTme=149&crseTracseSe=C0031&trainstCstmrId=500020034527",
+      "verified": true
+    },
+    {
+      "course_id": "WORK24-REAL-0016",
+      "course_name": "고객과 소통하는 힘! : 웃게 할 수 있다면 사게 할 수 있다!",
+      "provider": "에듀퓨어",
+      "unit_code": "1001010103_20v2",
+      "category_id": "service_fb",
+      "region": "전국(온라인)",
+      "duration_weeks": 4,
+      "cost_support": "근로자원격훈련",
+      "apply_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=ACG20243000975257&tracseTme=350&crseTracseSe=C0031&trainstCstmrId=500020034527",
+      "verified": true
+    }
+  ],
+  "welfare_benefits": [
+    {
+      "benefit_id": "WLF00000948",
+      "benefit_name": "학교 밖 청소년 지원",
+      "provider": "여성가족부 (학교밖청소년지원과)",
+      "region": "전국",
+      "benefit_type": "종합지원",
+      "amount_desc": "학교 밖 청소년의 개인적 수요와 특성을 고려한 상담, 교육, 직업체험 및 취업, 자립지원 프로그램을 제공",
+      "eligibility": "학교 밖 청소년 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000948&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00000078",
+      "benefit_name": "청소년특별지원",
+      "provider": "여성가족부 (학교밖청소년지원과)",
+      "region": "전국",
+      "benefit_type": "생활지원",
+      "amount_desc": "보호자가 없거나 실질적 보호를 받지 못하는 위기청소년의 생활·건강·학업·자립을 지원",
+      "eligibility": "위기청소년 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000078&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00001146",
+      "benefit_name": "시설 퇴소청소년 자립지원수당 지급",
+      "provider": "여성가족부 (청소년자립지원과)",
+      "region": "전국",
+      "benefit_type": "자립수당",
+      "amount_desc": "청소년쉼터 퇴소 및 청소년자립지원관 사례관리 중(또는 종료된) 청소년에게 자립지원수당 지급",
+      "eligibility": "청소년쉼터 퇴소자 등 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00001175",
+      "benefit_name": "자립준비청년 자립수당 지급",
+      "provider": "보건복지부 (청년정책팀)",
+      "region": "전국",
+      "benefit_type": "자립수당",
+      "amount_desc": "자립준비청년(보호종료아동)에게 자립수당을 지급하여 경제적 부담 완화 및 사회정착 지원",
+      "eligibility": "보호종료아동 등 자립준비청년 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001175&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00004661",
+      "benefit_name": "청년월세 한시 특별지원",
+      "provider": "국토교통부 (청년주거정책과)",
+      "region": "전국",
+      "benefit_type": "주거지원",
+      "amount_desc": "경제적 어려움을 겪는 청년층의 주거비 부담 경감을 위해 월세를 한시적으로 지원",
+      "eligibility": "청년 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004661&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00005440",
+      "benefit_name": "대중교통비 환급 지원(K-패스)",
+      "provider": "국토교통부 (광역교통경제과)",
+      "region": "전국",
+      "benefit_type": "교통비",
+      "amount_desc": "정기적으로 대중교통을 이용하는 서민·청년층 등을 대상으로 교통비 일부 환급",
+      "eligibility": "대중교통 정기 이용자 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005440&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00000060",
+      "benefit_name": "청년내일저축계좌",
+      "provider": "보건복지부 (자활정책과)",
+      "region": "전국",
+      "benefit_type": "학습·자산형성지원",
+      "amount_desc": "근로빈곤층 청년의 사회 안착을 위한 자산형성(저축) 지원",
+      "eligibility": "근로 중인 저소득 청년 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00001141",
+      "benefit_name": "지역사회 청소년통합지원체계(청소년안전망)",
+      "provider": "여성가족부 (청소년자립지원과)",
+      "region": "전국",
+      "benefit_type": "상담·자립지원",
+      "amount_desc": "학업중단, 가출 등 위기청소년에게 상담·보호·교육·자립 등 맞춤형 서비스 제공 (꿈드림센터 연계)",
+      "eligibility": "위기청소년 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001141&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00003236",
+      "benefit_name": "청소년상담1388 전화상담",
+      "provider": "여성가족부 (청소년자립지원과)",
+      "region": "전국",
+      "benefit_type": "상담",
+      "amount_desc": "365일 24시간 비대면 청소년 상담채널 (전화 1388)",
+      "eligibility": "전체 청소년",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003236&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "WLF00003245",
+      "benefit_name": "국민취업지원제도",
+      "provider": "고용노동부 (국민취업지원기획팀)",
+      "region": "전국",
+      "benefit_type": "취업지원",
+      "amount_desc": "저소득 구직자·청년 등 취업취약계층 대상 취업지원서비스 + 생계지원 병행 제공",
+      "eligibility": "저소득 구직자, 청년 등 (자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003245&wlfareInfoReldBztpCd=01",
+      "verified": true
+    },
+    {
+      "benefit_id": "YOUTH-20250626005400111137",
+      "benefit_name": "학교 밖 청소년 온라인 지원 강화",
+      "provider": "여성가족부 (학교밖청소년지원과)",
+      "region": "전국",
+      "benefit_type": "온라인상담·교육",
+      "amount_desc": "메타버스 기반 '꿈드림ON' 플랫폼을 통한 온라인 콘텐츠·프로그램 및 통합서비스 제공",
+      "eligibility": "학교 밖 청소년 (만 9~24세)",
+      "apply_url": "https://1388.go.kr",
+      "verified": true
+    },
+    {
+      "benefit_id": "YOUTH-20250626005400111138",
+      "benefit_name": "이주배경청년(청소년)지원",
+      "provider": "여성가족부 (학교밖청소년지원과)",
+      "region": "전국",
+      "benefit_type": "교육·심리지원",
+      "amount_desc": "진로역량 강화, 심리정서 지원, 다문화감수성 증진 프로그램 운영",
+      "eligibility": "이주배경 청(소)년 (만 8~24세)",
+      "apply_url": "https://www.rainbowyouth.or.kr/",
+      "verified": true
+    },
+    {
+      "benefit_id": "YOUTH-20260416005400112765",
+      "benefit_name": "청소년비즈쿨",
+      "provider": "중소벤처기업부",
+      "region": "전국",
+      "benefit_type": "창업·직업교육",
+      "amount_desc": "기업가정신 교육, 창업 체험활동, 창업동아리 지원 등 (전국 비즈쿨 운영학교 대상)",
+      "eligibility": "청소년 (초·중·고 연계, 자세한 조건은 apply_url 참고)",
+      "apply_url": "https://www.kised.or.kr/menu.es?mid=a10202010000",
+      "verified": true
+    },
+    {
+      "benefit_id": "YOUTH-20250617005400110952",
+      "benefit_name": "미혼청년 주거급여 분리지급",
+      "provider": "국토교통부",
+      "region": "전국",
+      "benefit_type": "주거지원",
+      "amount_desc": "부모와 따로 거주하는 만 19~29세 미혼 청년에게 주거급여를 별도 분리 지급 (기준임대료 한도 내 실제 임차료 지급)",
+      "eligibility": "중위소득 48% 이하, 주거급여 수급가구 내 만 19~29세 미혼자녀로 부모와 별도 거주(전입신고 필수)",
+      "apply_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003201",
+      "verified": true
+    }
+  ]
+}
