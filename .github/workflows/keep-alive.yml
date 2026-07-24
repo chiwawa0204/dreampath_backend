@@ -1,0 +1,14 @@
+name: Keep Render Awake
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'    # 10분마다 실행
+  workflow_dispatch:           # GitHub Actions 탭에서 수동 실행도 가능하게
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping /health
+        run: |
+          curl -sf https://dreampath-api.onrender.com/health || echo "핑 실패 (Render가 방금 깨어나는 중일 수 있음)"
